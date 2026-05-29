@@ -1,0 +1,2 @@
+# PDF optional dependency (recommended with Python 3.12)
+PyMuPDF==1.24.10
